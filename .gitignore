@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.pth
+*.pt
+*.zip
+*.png
+runs/
+Puddle1000_Grouped/

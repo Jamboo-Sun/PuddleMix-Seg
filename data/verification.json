@@ -1,0 +1,72 @@
+{
+  "dataset": "Puddle1000_Grouped",
+  "input_pairs": 984,
+  "skipped_verified_copies": 4,
+  "missing_reference_frame": "000000362",
+  "raw_components": 332,
+  "final_groups": 12,
+  "direct_pairs": 919,
+  "visual_pairs": 2648,
+  "splits": {
+    "training": {
+      "images": 626,
+      "ONR": 280,
+      "OFR": 346,
+      "groups": 7,
+      "empty": 14,
+      "puddle_pixels": 2389494,
+      "puddle_pct": 1.65672
+    },
+    "validation": {
+      "images": 122,
+      "ONR": 14,
+      "OFR": 108,
+      "groups": 2,
+      "empty": 0,
+      "puddle_pixels": 280786,
+      "puddle_pct": 0.99893
+    },
+    "testing": {
+      "images": 236,
+      "ONR": 63,
+      "OFR": 173,
+      "groups": 3,
+      "empty": 2,
+      "puddle_pixels": 800066,
+      "puddle_pct": 1.4714
+    }
+  },
+  "checks": {
+    "training__validation": {
+      "min_same_road_frame_gap": 199,
+      "max_gray_correlation": 0.907319188117981,
+      "pair": [
+        "000003441",
+        "000002601"
+      ],
+      "cross_history": 0,
+      "identical_RGB": 0
+    },
+    "training__testing": {
+      "min_same_road_frame_gap": 90,
+      "max_gray_correlation": 0.9499397277832031,
+      "pair": [
+        "000000681",
+        "000002061"
+      ],
+      "cross_history": 0,
+      "identical_RGB": 0
+    },
+    "validation__testing": {
+      "min_same_road_frame_gap": 210,
+      "max_gray_correlation": 0.8768401741981506,
+      "pair": [
+        "000002872",
+        "000003712"
+      ],
+      "cross_history": 0,
+      "identical_RGB": 0
+    }
+  },
+  "manifest_sha256": "9d23265e31931eb9a7443d5024c28905db23a5f22d7b5e0eb0d30db09939fc9a"
+}
